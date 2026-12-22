@@ -14,7 +14,7 @@
   <img alt="Profile Highlights" src="./assets/stats-dark.svg" width="100%" />
 </picture>
 
-- ▸ Founder **@ MK MULTIVERSE** — building scalable web apps, AI tools & real-world products
+- ▸ **Freelance Software Engineer** — **68+ projects completed** across web apps, AI tools & automation
 - ▸ Creator of **[ai-website-cloner-template](https://github.com/Murlikumardevops/ai-website-cloner-template)** — clone any website with one command using AI coding agents
 - ▸ Built **[TG-FileStreamBot](https://github.com/Murlikumardevops/TG-FileStreamBot)** & **[FileStreamBot](https://github.com/Murlikumardevops/FileStreamBot)** — instant direct stream & download links for Telegram files
 - ▸ Built **Learnix** ecosystem — web video player, PDF viewer & AI bot powered by Next.js, TypeScript & Python
