@@ -1,48 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="100%">
   <!-- Left Hero Text -->
-  <text x="20" y="38" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="20" fill="#57606a">hey, I&apos;m</text>
+  <text x="20" y="38" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="20" fill="#57606a">
+    hey, I&apos;m
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" fill="freeze"/>
+  </text>
 
-  <!-- Yellow brush underline under name -->
-  <path d="M 18,104 Q 155,97 345,103" fill="none" stroke="#eab308" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
-  <path d="M 22,107 Q 165,102 340,106" fill="none" stroke="#eab308" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <!-- Animated yellow brush underline under name -->
+  <path d="M 18,104 Q 155,97 345,103" fill="none" stroke="#eab308" stroke-width="10" stroke-linecap="round" opacity="0.85" stroke-dasharray="360" stroke-dashoffset="360">
+    <animate attributeName="stroke-dashoffset" from="360" to="0" dur="1.0s" begin="0.15s" fill="freeze"/>
+  </path>
+  <path d="M 22,107 Q 165,102 340,106" fill="none" stroke="#eab308" stroke-width="4" stroke-linecap="round" opacity="0.7" stroke-dasharray="350" stroke-dashoffset="350">
+    <animate attributeName="stroke-dashoffset" from="350" to="0" dur="1.1s" begin="0.25s" fill="freeze"/>
+  </path>
 
-  <text x="20" y="95" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="48" font-weight="bold" fill="#1f2328">Murli Kumar</text>
+  <text x="20" y="95" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="48" font-weight="bold" fill="#1f2328">
+    Murli Kumar
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" fill="freeze"/>
+  </text>
 
   <!-- Tagline with circled phrase -->
   <text x="20" y="148" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="25" fill="#1f2328">I build  AI tools  &amp; web apps</text>
   <text x="20" y="182" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="25" fill="#1f2328">and automation.</text>
 
-  <!-- Hand-drawn purple oval around "AI tools" -->
-  <path d="M 110,141 C 108,121 224,119 228,139 C 231,158 113,161 110,141 Z" fill="none" stroke="#7c3aed" stroke-width="2.3" stroke-linecap="round"/>
-  <path d="M 114,143 C 115,124 221,123 224,140 C 226,155 117,157 114,143" fill="none" stroke="#7c3aed" stroke-width="1.3" stroke-opacity="0.7" stroke-linecap="round"/>
+  <!-- Animated hand-drawn purple oval around "AI tools" -->
+  <path d="M 110,141 C 108,121 224,119 228,139 C 231,158 113,161 110,141 Z" fill="none" stroke="#7c3aed" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="280" stroke-dashoffset="280">
+    <animate attributeName="stroke-dashoffset" from="280" to="0" dur="1.1s" begin="0.45s" fill="freeze"/>
+    <animate attributeName="stroke-opacity" values="0.75;1;0.75" dur="3.5s" begin="1.6s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 114,143 C 115,124 221,123 224,140 C 226,155 117,157 114,143" fill="none" stroke="#7c3aed" stroke-width="1.3" stroke-opacity="0.7" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260">
+    <animate attributeName="stroke-dashoffset" from="260" to="0" dur="1.1s" begin="0.6s" fill="freeze"/>
+  </path>
 
   <!-- Location & Company -->
   <text x="20" y="222" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="15" fill="#57606a">@MK MULTIVERSE  ·  Noida / New Delhi, India</text>
 
-  <!-- "now building" + arrow -->
+  <!-- "now building" + gently pulsing arrow -->
   <text x="475" y="34" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="18" fill="#dc2626">now building</text>
-  <path d="M 596,29 Q 635,24 654,44" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M 644,43 L 655,45 L 652,34" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Sticky Note -->
-  <g transform="translate(650, 48) rotate(-2.5)">
-    <!-- Shadow -->
-    <rect x="4" y="6" width="176" height="156" rx="4" fill="#000000" opacity="0.25"/>
-    <!-- Yellow Note -->
-    <path d="M 2,4 Q 90,1 176,3 Q 178,80 175,158 Q 90,161 3,157 Q 0,80 2,4 Z" fill="#fde047" stroke="#eab308" stroke-width="1.5"/>
-    <!-- Tape -->
-    <rect x="64" y="-12" width="48" height="22" rx="2" fill="#9ca3af" opacity="0.75"/>
-    <!-- Cute hand-drawn terminal/house icon -->
-    <path d="M 56,56 L 88,30 L 120,56" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="64" y="56" width="48" height="34" rx="2" fill="none" stroke="#1f2937" stroke-width="2.4"/>
-    <path d="M 78,70 L 85,76 L 78,82 M 90,82 L 100,82" fill="none" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Sticky Text -->
-    <text x="88" y="118" text-anchor="middle" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="18" font-weight="bold" fill="#111827">MK Multiverse</text>
-    <text x="88" y="140" text-anchor="middle" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Web · AI · Bots</text>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 3,2; 0,0" dur="2.4s" repeatCount="indefinite"/>
+    <path d="M 596,29 Q 635,24 654,44" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 644,43 L 655,45 L 652,34" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- Sparkles -->
-  <path d="M 575,122 Q 576.44,128.56 583,130 Q 576.44,131.44 575,138 Q 573.56,131.44 567,130 Q 573.56,128.56 575,122 Z" fill="none" stroke="#fde047" stroke-width="1.8" stroke-linejoin="round"/>
-  <path d="M 525,168 Q 526.26,173.74 532,175 Q 526.26,176.26 525,182 Q 523.74,176.26 518,175 Q 523.74,173.74 525,168 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linejoin="round"/>
-  <path d="M 842,33 Q 843.62,40.38 851,42 Q 843.62,43.62 842,51 Q 840.38,43.62 833,42 Q 840.38,40.38 842,33 Z" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Floating Sticky Note -->
+  <g transform="translate(650, 48)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.2s" repeatCount="indefinite"/>
+      <g transform="rotate(-2.5)">
+        <!-- Shadow -->
+        <rect x="4" y="6" width="176" height="156" rx="4" fill="#000000" opacity="0.25"/>
+        <!-- Yellow Note -->
+        <path d="M 2,4 Q 90,1 176,3 Q 178,80 175,158 Q 90,161 3,157 Q 0,80 2,4 Z" fill="#fde047" stroke="#eab308" stroke-width="1.5"/>
+        <!-- Tape -->
+        <rect x="64" y="-12" width="48" height="22" rx="2" fill="#9ca3af" opacity="0.75"/>
+        <!-- Cute hand-drawn terminal/house icon -->
+        <path d="M 56,56 L 88,30 L 120,56" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="64" y="56" width="48" height="34" rx="2" fill="none" stroke="#1f2937" stroke-width="2.4"/>
+        <path d="M 78,70 L 85,76 L 78,82 M 90,82 L 100,82" fill="none" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Sticky Text -->
+        <text x="88" y="118" text-anchor="middle" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="18" font-weight="bold" fill="#111827">MK Multiverse</text>
+        <text x="88" y="140" text-anchor="middle" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Web · AI · Bots</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Twinkling Sparkles -->
+  <g><path d="M 575,122 Q 576.44,128.56 583,130 Q 576.44,131.44 575,138 Q 573.56,131.44 567,130 Q 573.56,128.56 575,122 Z" fill="none" stroke="#fde047" stroke-width="1.8" stroke-linejoin="round"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1.4;2.4;1.4" dur="2.2s" begin="0s" repeatCount="indefinite"/></path></g>
+  <g><path d="M 525,168 Q 526.26,173.74 532,175 Q 526.26,176.26 525,182 Q 523.74,176.26 518,175 Q 523.74,173.74 525,168 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linejoin="round"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1.4;2.4;1.4" dur="2.8s" begin="0.7s" repeatCount="indefinite"/></path></g>
+  <g><path d="M 842,33 Q 843.62,40.38 851,42 Q 843.62,43.62 842,51 Q 840.38,43.62 833,42 Q 840.38,40.38 842,33 Z" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linejoin="round"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.5s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1.4;2.4;1.4" dur="2.5s" begin="1.2s" repeatCount="indefinite"/></path></g>
 </svg>

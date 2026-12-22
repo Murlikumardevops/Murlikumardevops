@@ -1,16 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 118" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 124" width="100%">
 <defs>
 <pattern id="hatch0_light" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="10" stroke="#7c3aed" stroke-width="1.5" stroke-opacity="0.14"/></pattern>
 <pattern id="hatch1_light" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="10" stroke="#dc2626" stroke-width="1.5" stroke-opacity="0.14"/></pattern>
 <pattern id="hatch2_light" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="10" stroke="#16a34a" stroke-width="1.5" stroke-opacity="0.14"/></pattern>
 </defs>
-<rect x="0" y="8" width="270" height="98" rx="4" fill="url(#hatch0_light)"/><path d="M 4,8 Q 135.0,6.8 266,8.5 Q 270.8,57.0 269.5,102 Q 135.0,107.0 4,105.6 Q -0.8,57.0 0.4,12 Z" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/><path d="M 5,8.8 Q 135.0,9.2 265.5,7.5 Q 269.2,57.0 270.5,102 Q 135.0,105.2 4,106.6 Q 0.8,57.0 -0.4,12 Z" fill="none" stroke="#7c3aed" stroke-width="1.32" stroke-opacity="0.65" stroke-linecap="round"/>
-<text x="18" y="54" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="30" font-weight="bold" fill="#1f2328">80+</text>
-<text x="18" y="86" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="14" fill="#57606a">repos built &amp; shipped</text>
-<rect x="295" y="8" width="270" height="98" rx="4" fill="url(#hatch1_light)"/><path d="M 299,8 Q 430.0,6.8 561,8.5 Q 565.8,57.0 564.5,102 Q 430.0,107.0 299,105.6 Q 294.2,57.0 295.4,12 Z" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/><path d="M 300,8.8 Q 430.0,9.2 560.5,7.5 Q 564.2,57.0 565.5,102 Q 430.0,105.2 299,106.6 Q 295.8,57.0 294.6,12 Z" fill="none" stroke="#dc2626" stroke-width="1.32" stroke-opacity="0.65" stroke-linecap="round"/>
-<text x="313" y="54" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="30" font-weight="bold" fill="#1f2328">Full-Stack</text>
-<text x="313" y="86" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="14" fill="#57606a">Next.js · TypeScript · Python</text>
-<rect x="590" y="8" width="270" height="98" rx="4" fill="url(#hatch2_light)"/><path d="M 594,8 Q 725.0,6.8 856,8.5 Q 860.8,57.0 859.5,102 Q 725.0,107.0 594,105.6 Q 589.2,57.0 590.4,12 Z" fill="none" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/><path d="M 595,8.8 Q 725.0,9.2 855.5,7.5 Q 859.2,57.0 860.5,102 Q 725.0,105.2 594,106.6 Q 590.8,57.0 589.6,12 Z" fill="none" stroke="#16a34a" stroke-width="1.32" stroke-opacity="0.65" stroke-linecap="round"/>
-<text x="608" y="54" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="30" font-weight="bold" fill="#1f2328">AI &amp; Bots</text>
-<text x="608" y="86" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="14" fill="#57606a">tools, APIs &amp; automation</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.5s" begin="0s" repeatCount="indefinite"/>
+<rect x="0" y="12" width="270" height="98" rx="4" fill="url(#hatch0_light)"/><path d="M 4,12 Q 135.0,10.8 266,12.5 Q 270.8,61.0 269.5,106 Q 135.0,111.0 4,109.6 Q -0.8,61.0 0.4,16 Z" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"><animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3.6s" begin="0s" repeatCount="indefinite"/></path><path d="M 5,12.8 Q 135.0,13.2 265.5,11.5 Q 269.2,61.0 270.5,106 Q 135.0,109.2 4,110.6 Q 0.8,61.0 -0.4,16 Z" fill="none" stroke="#7c3aed" stroke-width="1.32" stroke-opacity="0.65" stroke-linecap="round"/>
+<text x="18" y="58" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="30" font-weight="bold" fill="#1f2328">80+</text>
+<text x="18" y="90" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="14" fill="#57606a">repos built &amp; shipped</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.5s" begin="0.7s" repeatCount="indefinite"/>
+<rect x="295" y="12" width="270" height="98" rx="4" fill="url(#hatch1_light)"/><path d="M 299,12 Q 430.0,10.8 561,12.5 Q 565.8,61.0 564.5,106 Q 430.0,111.0 299,109.6 Q 294.2,61.0 295.4,16 Z" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"><animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3.6s" begin="0.7s" repeatCount="indefinite"/></path><path d="M 300,12.8 Q 430.0,13.2 560.5,11.5 Q 564.2,61.0 565.5,106 Q 430.0,109.2 299,110.6 Q 295.8,61.0 294.6,16 Z" fill="none" stroke="#dc2626" stroke-width="1.32" stroke-opacity="0.65" stroke-linecap="round"/>
+<text x="313" y="58" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="30" font-weight="bold" fill="#1f2328">Full-Stack</text>
+<text x="313" y="90" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="14" fill="#57606a">Next.js · TypeScript · Python</text>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.5s" begin="1.4s" repeatCount="indefinite"/>
+<rect x="590" y="12" width="270" height="98" rx="4" fill="url(#hatch2_light)"/><path d="M 594,12 Q 725.0,10.8 856,12.5 Q 860.8,61.0 859.5,106 Q 725.0,111.0 594,109.6 Q 589.2,61.0 590.4,16 Z" fill="none" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"><animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3.6s" begin="1.4s" repeatCount="indefinite"/></path><path d="M 595,12.8 Q 725.0,13.2 855.5,11.5 Q 859.2,61.0 860.5,106 Q 725.0,109.2 594,110.6 Q 590.8,61.0 589.6,16 Z" fill="none" stroke="#16a34a" stroke-width="1.32" stroke-opacity="0.65" stroke-linecap="round"/>
+<text x="608" y="58" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="30" font-weight="bold" fill="#1f2328">AI &amp; Bots</text>
+<text x="608" y="90" font-family="'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif" font-size="14" fill="#57606a">tools, APIs &amp; automation</text>
+</g>
 </svg>
