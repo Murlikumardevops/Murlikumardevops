@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Murli Kumar — Software Engineer" src="./assets/hero-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=3" />
+  <img alt="Murli Kumar — Software Engineer" src="./assets/hero-dark.svg?v=3" width="100%" />
 </picture>
 
 | | |
@@ -9,9 +9,9 @@
 | **Software Engineer / AI tools, web apps & automation.** | [Portfolio](https://murlikumarportfolio.vercel.app/) · [GitHub](https://github.com/Murlikumardevops) · [Repositories](https://github.com/Murlikumardevops?tab=repositories) |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-  <img alt="Profile Highlights" src="./assets/stats-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg?v=3" />
+  <img alt="Profile Highlights" src="./assets/stats-dark.svg?v=3" width="100%" />
 </picture>
 
 - ▸ **Freelance Software Engineer** — **68+ projects completed** across web apps, AI tools & automation
@@ -22,9 +22,9 @@
 - ▸ Core focus — **Frontend • Backend • APIs • Automation** · *"I learn fast, ship fast"*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img alt="Tech Stack" src="./assets/stack-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=3" />
+  <img alt="Tech Stack" src="./assets/stack-dark.svg?v=3" width="100%" />
 </picture>
 
 ### Selected work
